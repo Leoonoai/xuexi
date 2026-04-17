@@ -1,0 +1,15 @@
+{
+  "id": "P008",
+  "name": "xuexi",
+  "description": "个人知识聚合器：CC 定时从生财有术/GitHub/YouTube/公众号等来源爬取内容，Claude API 整理（摘要+学习要点+发散思考），Next.js+Supabase+Vercel 部署",
+  "path": "/home/devuser/dev/imoss/projects/xuexi",
+  "projectType": "dev",
+  "techStack": [],
+  "status": "active",
+  "createdAt": "2026-04-17T07:02:12.246Z",
+  "updatedAt": "2026-04-17T07:02:12.246Z",
+  "settings": {
+    "defaultAgent": "claude-code",
+    "autoExtractRules": true
+  }
+}
